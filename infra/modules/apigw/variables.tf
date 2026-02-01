@@ -1,0 +1,9 @@
+variable "project_name" { type = string }
+variable "cloudfront_domain" { type = string }
+variable "user_pool_id" { type = string }
+variable "user_pool_client_id" { type = string }
+variable "region" { type = string }
+variable "todo_post_lambda_arn" { type = string }
+variable "todo_get_lambda_arn" { type = string }
+variable "todo_put_lambda_arn" { type = string }
+variable "todo_delete_lambda_arn" { type = string }

@@ -1,0 +1,12 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.backup
+crash.log
+
+# Executables
+*.exe
+
+# OS files
+.DS_Store
+Thumbs.db
